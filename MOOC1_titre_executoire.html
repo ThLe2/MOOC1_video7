@@ -50,10 +50,9 @@ footer { background:var(--navy); color:rgba(255,255,255,.75); text-align:center;
   <p class="hero-sub">La clé indispensable pour engager l’exécution forcée</p>
   <div class="hero-meta">
     <span class="hero-chip">🎬 Vidéo de formation</span>
-    <span class="hero-chip">⏱ 5 min 38 s</span>
+    <span class="hero-chip">⏱ 3 min 09 s</span>
     <span class="hero-chip">📐 720p HD</span>
     <span class="hero-chip">💬 ST FR</span>
-    <span class="hero-chip">⚡ 0,9×</span>
   </div>
 </header>
 
@@ -62,13 +61,17 @@ footer { background:var(--navy); color:rgba(255,255,255,.75); text-align:center;
     <div class="player-info">
       <span class="player-title">Le titre exécutoire : la clé indispensable pour engager l’exécution forcée</span>
       <div class="player-badges">
-        <span class="pbadge dur">⏱ 5 min 38 s</span>
+        <span class="pbadge dur">⏱ 3 min 09 s</span>
         <span class="pbadge res">📐 720p</span>
         <span class="pbadge mod">📚 Le titre exécutoire</span>
       </div>
     </div>
     <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#000;">
-      <div id="player" style="position:absolute;top:0;left:0;width:100%;height:100%;"></div>
+      <video controls preload="metadata" playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;">
+        <source src="recouvrement_mooc1_s7_capsule.mp4" type="video/mp4">
+        <track kind="subtitles" src="recouvrement_mooc1_s7_capsule.vtt" srclang="fr" label="Français">
+        Votre navigateur ne peut pas lire cette vidéo. <a href="recouvrement_mooc1_s7_capsule.mp4" style="color:#7dd3fc;">Ouvrir la vidéo</a>.
+      </video>
     </div>
   </div>
 </div>
@@ -80,35 +83,6 @@ footer { background:var(--navy); color:rgba(255,255,255,.75); text-align:center;
   <div>Contenu élaboré à des fins de formation professionnelle.</div>
   <div class="footer-mention">Document de travail pédagogique.</div>
 </footer>
-
-<script>
-  var tag = document.createElement('script');
-  tag.src = "https://www.youtube.com/iframe_api";
-  var firstScriptTag = document.getElementsByTagName('script')[0];
-  firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
-
-  var player;
-  function onYouTubeIframeAPIReady() {
-    player = new YT.Player('player', {
-      videoId: 'EbeaiPa83MQ',
-      playerVars: {
-        'cc_load_policy': 1,
-        'cc_lang_pref':  'fr',
-        'hl':            'fr',
-        'rel':           0,
-        'modestbranding':1
-      },
-      events: {
-        'onReady': function(event) { event.target.setPlaybackRate(0.9); },
-        'onStateChange': function(event) {
-          if (event.data === YT.PlayerState.PLAYING && player.getPlaybackRate() !== 0.9) {
-            player.setPlaybackRate(0.9);
-          }
-        }
-      }
-    });
-  }
-</script>
 
 </body>
 </html>
